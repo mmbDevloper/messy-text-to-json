@@ -1,0 +1,23 @@
+{
+  "job_title": "Full Stack Developer",
+  "company_name": "Northstar Digital",
+  "location": "Karachi, Pakistan",
+  "job_type": "full-time, on-site",
+  "salary": null,
+  "experience": "at least 3 years",
+  "required_skills": [
+    "PHP",
+    "Laravel",
+    "JavaScript",
+    "MySQL",
+    "REST APIs"
+  ],
+  "responsibilities": [
+    "Build and maintain web applications",
+    "Integrate third-party services",
+    "Work with the product team"
+  ],
+  "qualifications": [],
+  "application_email": "careers@northstar.example",
+  "application_url": null
+}

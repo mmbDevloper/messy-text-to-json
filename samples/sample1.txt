@@ -1,0 +1,1 @@
+We're hiring a Full Stack Developer at Northstar Digital in Karachi, Pakistan. This is a full-time, on-site position. Applicants should have at least 3 years of experience with PHP, Laravel, JavaScript, MySQL and REST APIs. You'll build and maintain web applications, integrate third-party services and work with the product team. Send your CV to careers@northstar.example.

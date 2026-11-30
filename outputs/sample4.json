@@ -1,0 +1,28 @@
+{
+  "job_title": "PHP MVC Engineer",
+  "company_name": null,
+  "location": "Lahore, Pakistan",
+  "job_type": "full-time",
+  "salary": null,
+  "experience": "4+ years",
+  "required_skills": [
+    "PHP",
+    "OOP",
+    "Laravel",
+    "MVC framework",
+    "RESTful APIs",
+    "SQL",
+    "Git"
+  ],
+  "responsibilities": [
+    "Design backend services",
+    "Maintain databases",
+    "Review code",
+    "Fix production issues"
+  ],
+  "qualifications": [
+    "4+ years building PHP applications"
+  ],
+  "application_email": "hiring@example.net",
+  "application_url": null
+}

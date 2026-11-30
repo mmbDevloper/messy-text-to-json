@@ -1,0 +1,25 @@
+{
+  "job_title": "Shopify Developer",
+  "company_name": "Zidello",
+  "location": "Remote",
+  "job_type": null,
+  "salary": "will be discussed during the interview",
+  "experience": null,
+  "required_skills": [
+    "Liquid",
+    "JavaScript",
+    "CSS",
+    "Shopify 2.0",
+    "REST APIs"
+  ],
+  "responsibilities": [
+    "Customize Shopify themes",
+    "Improve storefront performance",
+    "Integrate payment and shipping services"
+  ],
+  "qualifications": [
+    "Experience with Shopify 2.0 and REST APIs is required"
+  ],
+  "application_email": null,
+  "application_url": null
+}

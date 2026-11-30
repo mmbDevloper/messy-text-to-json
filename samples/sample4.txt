@@ -1,0 +1,1 @@
+PHP MVC Engineer — Lahore, Pakistan — full-time. Required: 4+ years building PHP applications, strong OOP, Laravel or another MVC framework, RESTful APIs, SQL and Git. Responsibilities include designing backend services, maintaining databases, reviewing code and fixing production issues. Apply at hiring@example.net.
